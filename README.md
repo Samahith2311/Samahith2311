@@ -1,9 +1,9 @@
-<a href="https://claude.ai/artifact/JbH7YSA7mQmBtAcrzZc9dK">
+<a href="https://portfolio-xi-henna-56.vercel.app/">
   <img src="assets/city.webp" width="100%" alt="Samahith A, I build software end to end. A 3D city of 36 projects rises as 3,169 commits replay.">
 </a>
 
 <p align="center">
-  <a href="https://claude.ai/artifact/JbH7YSA7mQmBtAcrzZc9dK"><img src="assets/btn-portfolio.svg" height="43" alt="Portfolio"></a>
+  <a href="https://portfolio-xi-henna-56.vercel.app/"><img src="assets/btn-portfolio.svg" height="43" alt="Portfolio"></a>
   <a href="https://www.nfchandshake.in"><img src="assets/btn-handshake.svg" height="43" alt="Handshake NFC"></a>
   <a href="https://www.linkedin.com/in/samahith23a/"><img src="assets/btn-linkedin.svg" height="43" alt="LinkedIn"></a>
   <a href="https://takeuforward.org/profile/samahith23"><img src="assets/btn-takeuforward.svg" height="43" alt="Take U Forward"></a>
@@ -12,7 +12,7 @@
   <a href="mailto:samahith23@hotmail.com"><img src="assets/btn-email.svg" height="43" alt="Email"></a>
 </p>
 
-I'm a computer science student at Maharaja Institute of Technology Mysore (class of 2028) and the founder of **Handshake NFC**. I like owning the whole thing: the design, the database, the app and the deployment. Every tower in the city above is a project I built or helped build, and its height comes from real commits.
+I'm the founder of **Handshake NFC** and a software developer who owns the whole product: design, database, app and deployment. Every tower above is a project I built or helped build, and its height comes from real commits.
 
 ## My startup: Handshake NFC
 
@@ -24,7 +24,7 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 
 ## Things I've built
 
-<p><a href="https://claude.ai/artifact/JbH7YSA7mQmBtAcrzZc9dK">
+<p><a href="https://portfolio-xi-henna-56.vercel.app/">
   <img src="assets/showcase.webp" width="100%" alt="A rotating 3D showcase: Zero Trust Engine, SENTINEL-X, College Bus Tracker, Critter Quest, ForensiFace, The Orrery, EcoReport and the EV Charging Warehouse.">
 </a></p>
 
@@ -59,7 +59,7 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 
 </details>
 <details>
-<summary><b>Built for college</b> &nbsp;(4)</summary>
+<summary><b>Campus and institution systems</b> &nbsp;(4)</summary>
 <br>
 
 - **College Bus Tracker**: Live bus location for students, drivers and admins. <sub>Dart · Flutter · Appwrite</sub> (private)
@@ -141,7 +141,7 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 - **2nd place at HACKMITTEN 3.0**, a national 24-hour hackathon, with Team F40
 - **Founder of Handshake NFC**
 - **Diamond League on Google Skills**, with 13 badges, 8 of them from the Google DeepMind series
-- I lead the Robotics and Drones Lab club, and I'm student coordinator for my department's 3-day AI agents workshop
+- I lead the Robotics and Drones Lab club, and coordinate a 3-day AI agents workshop
 - Preparing for Google Summer of Code
 
 <details>
@@ -168,7 +168,6 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 <summary>Live GitHub stats</summary>
 <br>
 
-<img src="https://github-readme-stats.shion.dev/api?username=Samahith2311&bg_color=05283F&title_color=EEF6F1&text_color=94B9C7&icon_color=FF6F32&ring_color=FF6F32&border_color=2A6788&include_all_commits=true&count_private=false" alt="GitHub stats">
 <img src="https://streak-stats.demolab.com/?user=Samahith2311&background=05283F&border=2A6788&stroke=2A6788&ring=FF6F32&fire=FF6F32&currStreakNum=EEF6F1&sideNums=EEF6F1&currStreakLabel=FF6F32&sideLabels=94B9C7&dates=94B9C7" alt="GitHub contribution streak">
 <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Samahith2311&bg_color=05283F&title_color=EEF6F1&text_color=94B9C7&icon_color=FF6F32&ring_color=FF6F32&border_color=2A6788&include_all_commits=true&count_private=false&layout=compact" alt="Top languages">
 
