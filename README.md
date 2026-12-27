@@ -1,15 +1,181 @@
-# 💫 About Me:
-Hello, I'm Samahith A<br>Pursuing Data Analytics<br>Improving my Coding Logics, Experience
+<a href="https://claude.ai/artifact/JbH7YSA7mQmBtAcrzZc9dK">
+  <img src="assets/city.webp" width="100%" alt="Samahith A, I build software end to end. A 3D city of 36 projects rises as 3,169 commits replay.">
+</a>
 
+<p align="center">
+  <a href="https://claude.ai/artifact/JbH7YSA7mQmBtAcrzZc9dK"><img src="assets/btn-portfolio.svg" height="43" alt="Portfolio"></a>
+  <a href="https://www.nfchandshake.in"><img src="assets/btn-handshake.svg" height="43" alt="Handshake NFC"></a>
+  <a href="https://www.linkedin.com/in/samahith23a/"><img src="assets/btn-linkedin.svg" height="43" alt="LinkedIn"></a>
+  <a href="https://takeuforward.org/profile/samahith23"><img src="assets/btn-takeuforward.svg" height="43" alt="Take U Forward"></a>
+  <a href="https://www.skills.google/public_profiles/3c047d1f-31d7-4097-b95d-598e236edf0f"><img src="assets/btn-skills.svg" height="43" alt="Google Skills"></a>
+  <a href="https://www.instagram.com/samahith_sarkar/"><img src="assets/btn-instagram.svg" height="43" alt="Instagram"></a>
+  <a href="mailto:samahith23@hotmail.com"><img src="assets/btn-email.svg" height="43" alt="Email"></a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/samahith_sarkar/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/samahith-a-467ab0323) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:samahith23@hotmail.com) 
+I'm a computer science student at Maharaja Institute of Technology Mysore (class of 2028) and the founder of **Handshake NFC**. I like owning the whole thing: the design, the database, the app and the deployment. Every tower in the city above is a project I built or helped build, and its height comes from real commits.
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat-square&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat-square&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=flat-square&logo=css3&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=flat-square&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=flat-square&logo=netlify&logoColor=#00C7B7) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat-square&logo=vercel&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=flat-square&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat-square&logo=render&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat-square&logo=google-cloud&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=flat-square&logo=typescript&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=flat-square&logo=express&logoColor=%2361DAFB) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat-square&logo=fastapi) ![Next JS](https://img.shields.io/badge/Next-black?style=flat-square&logo=next.js&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=flat-square&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=flat-square&logo=mongodb&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-a08021?style=flat-square&logo=firebase&logoColor=ffcd34) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=flat-square&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=flat-square&logo=figma&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=flat-square&logo=githubactions&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=flat-square&logo=github&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat-square&logo=notion&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=flat-square&logo=Meta&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=flat-square&logo=powerbi&logoColor=black) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=flat-square&logo=prettier&logoColor=black) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=flat-square&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Samahith2311&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Samahith2311&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Samahith2311&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+## My startup: Handshake NFC
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<a href="https://www.nfchandshake.in">
+  <img src="assets/handshake-tap.webp" width="100%" alt="One tap, your whole profile. A 3D NFC card taps a phone and the profile opens.">
+</a>
+
+Custom NFC cards that open your profile the moment a phone touches them. **[Visit nfchandshake.in](https://www.nfchandshake.in)** · [try the demo profile](https://www.nfchandshake.in/u/demo)
+
+## Things I've built
+
+<p><a href="https://claude.ai/artifact/JbH7YSA7mQmBtAcrzZc9dK">
+  <img src="assets/showcase.webp" width="100%" alt="A rotating 3D showcase: Zero Trust Engine, SENTINEL-X, College Bus Tracker, Critter Quest, ForensiFace, The Orrery, EcoReport and the EV Charging Warehouse.">
+</a></p>
+
+| Project | What it does | Links |
+| :-- | :-- | :-- |
+| **Zero Trust Engine** | Links identity and cloud logs into attack chains. 2nd place at HACKMITTEN 3.0. | [code](https://github.com/Samahith2311/TEAMF40-ZERO-TRUST-IDENTITY-PROTECTION) |
+| **SENTINEL-X** | A security operations console with its own safe attack simulator. Team project. | [code](https://github.com/Samahith2311/SENTINAL-X) |
+| **College Bus Tracker** | Live bus location for students, drivers and admins. | private |
+| **Critter Quest** | A 3D monster-catching game in the browser. | [code](https://github.com/Samahith2311/Critter-Quest) |
+| **ForensiFace** | Research on rebuilding faces from damaged CCTV footage. | private |
+| **The Orrery** | A mechanical solar system you turn by scrolling. | [code](https://github.com/Samahith2311/3D-website-page) |
+| **EcoReport** | Report pollution in Mysuru and follow each complaint until it closes. | [live](https://eco-report-1f3l.onrender.com/) · [code](https://github.com/Samahith2311/ECO--report) |
+| **EV Charging Warehouse** | Analytics over India's public station list and simulated charging sessions. | [code](https://github.com/Samahith2311/EV-Charging-Network-DATAWARE-HOUSE-) |
+
+## Code, running
+
+<p><a href="https://github.com/Samahith2311/TUF-Solutions/tree/main/DSA/General/trapping-rainwater">
+  <img src="assets/rain-water.svg" width="100%" alt="My C++ two pointer solution to Trapping Rain Water running step by step; it traps 6 units.">
+</a></p>
+
+<p><img src="assets/quicksort.svg" width="100%" alt="Quicksort sorting my tools by how many projects use them: TypeScript 13, Python 11, React 10, JavaScript 10, and so on."></p>
+
+**Also in my toolbox:** Dart, Flutter, Kotlin, Java, C, PyTorch, OpenCV, Tailwind CSS, MySQL, Firebase, Vercel, Netlify, Render, Google Cloud, Figma, Power BI, Postman and Git.
+
+## All 36 projects
+
+<details>
+<summary><b>My startup</b> &nbsp;(1)</summary>
+<br>
+
+- **Handshake NFC**: Custom NFC cards that open your profile on a tap. My startup. <sub>TypeScript · Next.js · three.js · PostgreSQL</sub> ([live](https://www.nfchandshake.in))
+
+</details>
+<details>
+<summary><b>Built for college</b> &nbsp;(4)</summary>
+<br>
+
+- **College Bus Tracker**: Live bus location for students, drivers and admins. <sub>Dart · Flutter · Appwrite</sub> (private)
+- **Accreditation tracker**: Checklists for a department's accreditation files, with admin and view-only roles. Client work. <sub>TypeScript · React · Supabase</sub> (private)
+- **Alumni portal**: Alumni registration and batch directory for my CSE department. <sub>TypeScript · Next.js · Supabase</sub> (private)
+- **CampusPass**: Digital leave and gate passes: student asks, HOD approves, security scans. Team project. <sub>TypeScript · Next.js · Supabase</sub> (private)
+
+</details>
+<details>
+<summary><b>Security and research</b> &nbsp;(4)</summary>
+<br>
+
+- **ForensiFace**: Research on rebuilding faces from damaged CCTV footage. <sub>Python · PyTorch · OpenCV · Streamlit</sub> (private)
+- **SENTINEL-X**: A security operations console with its own safe attack simulator. Team project. <sub>Python · FastAPI · React · MongoDB</sub> ([code](https://github.com/Samahith2311/SENTINAL-X))
+- **Zero Trust Engine**: Links identity and cloud logs into attack chains. 2nd place at HACKMITTEN 3.0. <sub>Python · FastAPI · React · MongoDB</sub> ([code](https://github.com/Samahith2311/TEAMF40-ZERO-TRUST-IDENTITY-PROTECTION))
+- **MalwareLab**: Static analysis of Windows executables with explainable risk indicators. <sub>Python · FastAPI · React · TypeScript</sub> ([code](https://github.com/Samahith2311/MalwareLab))
+
+</details>
+<details>
+<summary><b>Systems and AI tools</b> &nbsp;(5)</summary>
+<br>
+
+- **MirrorSync**: Mirrors a Windows screen over the network and sends input back. <sub>C++ · Kotlin · FFmpeg · SDL2</sub> (private)
+- **voicetexts**: Offline dictation for Windows: hold a key, speak, and the text is typed. <sub>Python · Whisper · Ollama</sub> ([code](https://github.com/Samahith2311/voicetexts))
+- **VALLEYEYE**: Maps flood extent from satellite radar and which roads are cut off. <sub>Python · FastAPI</sub> ([code](https://github.com/Samahith2311/VALLEYEYE))
+- **SunoSamjho Live**: Live voice conversation across Indian languages, built on Gnani AI. <sub>TypeScript · React</sub> ([code](https://github.com/Samahith2311/demo-gnani-ai-))
+- **Nexus RAG**: A chatbot that answers from your own documents. <sub>Python · FastAPI · React</sub> (private)
+
+</details>
+<details>
+<summary><b>Web apps</b> &nbsp;(12)</summary>
+<br>
+
+- **Live Pass**: QR lunch coupons that change every 20 seconds, with a volunteer scanner. <sub>TypeScript · Express · SQLite</sub> ([code](https://github.com/Samahith2311/food-system))
+- **Punter Scoreboard**: An unofficial Ricky Ponting statistics site with a compare tool. <sub>TypeScript · Next.js · Supabase</sub> ([code](https://github.com/Samahith2311/ricky-ponting-fan))
+- **Weather and World Clock**: Weather and local time for the cities you care about. <sub>JavaScript</sub> ([live](https://weatherworldclockdashboard.netlify.app/) · [code](https://github.com/Samahith2311/weather-clock-dashboard))
+- **Vaultly**: A learning-project password manager that encrypts in the browser. <sub>JavaScript · Web Crypto</sub> ([code](https://github.com/Samahith2311/password-manager))
+- **PDF Word Counter**: Counts letters, words and lines in PDF, Word and text files. <sub>JavaScript · Express</sub> ([code](https://github.com/Samahith2311/pdf-word-counter))
+- **FocusTabs**: A tab manager and focus timer that blocks sites. <sub>JavaScript · Extension</sub> ([code](https://github.com/Samahith2311/focus-tab))
+- **AI Study Buddy**: Ask your notes questions and get answers with citations. <sub>TypeScript · Next.js · Gemini · Supabase</sub> ([live](https://ai-study-rag-bot.vercel.app) · [code](https://github.com/Samahith2311/AI-STUDY-RAG-BOT))
+- **Memoir**: A coffee journal with streaks and a calendar. <sub>JavaScript</sub> ([live](https://memoir-v2.vercel.app/) · [code](https://github.com/Samahith2311/Memoir-v2))
+- **Smart Health Bot**: A chat assistant that sets water and health reminders. <sub>Python · Flask</sub> ([code](https://github.com/Samahith2311/smart-health-bot))
+- **LearnHub**: An online course site with accounts and reviews. <sub>JavaScript · Express · MongoDB</sub> ([code](https://github.com/Samahith2311/learnhub))
+- **Page Summarizer**: A browser extension that summarises the page you are on. <sub>TypeScript · React · Express</sub> ([code](https://github.com/Samahith2311/WebPage-Summarizer-AI))
+- **Untrip**: Trip planning with hotels, flights and cars. My earliest project on GitHub. <sub>JavaScript · React · Express · MongoDB</sub> ([code](https://github.com/Samahith2311/Untrip))
+
+</details>
+<details>
+<summary><b>Games and 3D</b> &nbsp;(4)</summary>
+<br>
+
+- **The Orrery**: A mechanical solar system you turn by scrolling. <sub>TypeScript · three.js · React</sub> ([code](https://github.com/Samahith2311/3D-website-page))
+- **Critter Quest**: A 3D monster-catching game in the browser. <sub>TypeScript · three.js</sub> ([code](https://github.com/Samahith2311/Critter-Quest))
+- **Air Draw**: Draw in the air while your webcam tracks your hand. <sub>JavaScript · MediaPipe</sub> ([code](https://github.com/Samahith2311/Air-Drawing))
+- **Rough Board**: A sketchy whiteboard in the browser. <sub>JavaScript · React</sub> ([code](https://github.com/Samahith2311/ROUGH-BOARD))
+
+</details>
+<details>
+<summary><b>Data</b> &nbsp;(4)</summary>
+<br>
+
+- **EcoReport**: Report pollution in Mysuru and follow each complaint until it closes. <sub>TypeScript · Next.js · PostgreSQL · Leaflet</sub> ([live](https://eco-report-1f3l.onrender.com/) · [code](https://github.com/Samahith2311/ECO--report))
+- **EV Charging Warehouse**: Analytics over India's public station list and simulated charging sessions. <sub>Python · MongoDB · Streamlit</sub> ([code](https://github.com/Samahith2311/EV-Charging-Network-DATAWARE-HOUSE-))
+- **Bestseller Analyzer**: Tracks bestseller lists and how each book's rank moves. <sub>JavaScript · Express · SQLite</sub> ([code](https://github.com/Samahith2311/amazon-bestsellers-analyzer))
+- **F1 Season Analysis**: Standings, lap times, and pace against track temperature. <sub>Python · Streamlit</sub> ([code](https://github.com/Samahith2311/f1-season-analysis-dashboard))
+
+</details>
+<details>
+<summary><b>Problem solving</b> &nbsp;(2)</summary>
+<br>
+
+- **TUF Solutions**: My Take U Forward solutions in C++, synced as I solve them. <sub>C++</sub> ([code](https://github.com/Samahith2311/TUF-Solutions))
+- **LeetCode**: Solutions synced from LeetCode. <sub>C++ · Python</sub> ([code](https://github.com/Samahith2311/leetcode-probs))
+
+</details>
+
+## Milestones
+
+- **2nd place at HACKMITTEN 3.0**, a national 24-hour hackathon, with Team F40
+- **Founder of Handshake NFC**
+- **Diamond League on Google Skills**, with 13 badges, 8 of them from the Google DeepMind series
+- I lead the Robotics and Drones Lab club, and I'm student coordinator for my department's 3-day AI agents workshop
+- Preparing for Google Summer of Code
+
+<details>
+<summary>All 13 Google Skills badges</summary>
+<br>
+
+- Data Management and Storage in the Cloud <sub>24 Nov 2026</sub>
+- Introduction to Data Analytics in Google Cloud <sub>15 Nov 2026</sub>
+- Google DeepMind 08: Capstone, Develop Your Model for Real-World Impact <sub>1 Nov 2026</sub>
+- Google DeepMind 07: Accelerate Your Model <sub>1 Nov 2026</sub>
+- Google DeepMind 05: Fine-Tune Your Model <sub>1 Nov 2026</sub>
+- Google DeepMind 04: Discover the Transformer Architecture <sub>26 Oct 2026</sub>
+- Google DeepMind 03: Design and Train Neural Networks <sub>25 Oct 2026</sub>
+- Google DeepMind 02: Represent Your Language Data <sub>18 Oct 2026</sub>
+- Google DeepMind: Train a Small Language Model <sub>13 Oct 2026</sub>
+- Google DeepMind 01: Build Your Own Small Language Model <sub>3 Oct 2026</sub>
+- Introduction to Responsible AI <sub>4 Dec 2025</sub>
+- Introduction to Large Language Models <sub>4 Dec 2025</sub>
+- Introduction to Generative AI <sub>4 Dec 2025</sub>
+
+</details>
+
+<details>
+<summary>Live GitHub stats</summary>
+<br>
+
+<img src="https://github-readme-stats.shion.dev/api?username=Samahith2311&bg_color=05283F&title_color=EEF6F1&text_color=94B9C7&icon_color=FF6F32&ring_color=FF6F32&border_color=2A6788&include_all_commits=true&count_private=false" alt="GitHub stats">
+<img src="https://streak-stats.demolab.com/?user=Samahith2311&background=05283F&border=2A6788&stroke=2A6788&ring=FF6F32&fire=FF6F32&currStreakNum=EEF6F1&sideNums=EEF6F1&currStreakLabel=FF6F32&sideLabels=94B9C7&dates=94B9C7" alt="GitHub contribution streak">
+<img src="https://github-readme-stats.shion.dev/api/top-langs/?username=Samahith2311&bg_color=05283F&title_color=EEF6F1&text_color=94B9C7&icon_color=FF6F32&ring_color=FF6F32&border_color=2A6788&include_all_commits=true&count_private=false&layout=compact" alt="Top languages">
+
+</details>
+
+---
+
+**Want your own tap-to-share card, or want to build something together?** [Email me](mailto:samahith23@hotmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/samahith23a/).
+
+<sub>Commit numbers: my own commits on all branches of 40 repositories, private and team repos included, merge commits left out, counted on 27 December 2026.</sub>
