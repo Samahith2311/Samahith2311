@@ -1,5 +1,5 @@
 <a href="https://portfolio-xi-henna-56.vercel.app/">
-  <img src="assets/city.webp" width="100%" alt="Samahith A, I build software end to end. A 3D city of 36 projects rises as 3,169 commits replay.">
+  <img src="assets/city.webp" width="100%" alt="Samahith A, I build software end to end. A 3D city of 39 projects rises as 3,674 commits replay.">
 </a>
 
 <p align="center">
@@ -25,7 +25,7 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 ## Things I've built
 
 <p><a href="https://portfolio-xi-henna-56.vercel.app/">
-  <img src="assets/showcase.webp" width="100%" alt="A rotating 3D showcase: Zero Trust Engine, SENTINEL-X, College Bus Tracker, Critter Quest, ForensiFace, The Orrery, EcoReport and the EV Charging Warehouse.">
+  <img src="assets/showcase.webp" width="100%" alt="A rotating 3D showcase: Zero Trust Engine, SENTINEL-X, College Bus Tracker, Vehicle Dashboard, LeafShift, Critter Quest, ForensiFace, The Orrery, EcoReport and the EV Charging Warehouse.">
 </a></p>
 
 | Project | What it does | Links |
@@ -33,6 +33,8 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 | **Zero Trust Engine** | Links identity and cloud logs into attack chains. 2nd place at HACKMITTEN 3.0. | [code](https://github.com/Samahith2311/TEAMF40-ZERO-TRUST-IDENTITY-PROTECTION) |
 | **SENTINEL-X** | A security operations console with its own safe attack simulator. Team project. | [code](https://github.com/Samahith2311/SENTINAL-X) |
 | **College Bus Tracker** | Live bus location for students, drivers and admins. | private |
+| **Vehicle Dashboard** | A connected-car dashboard for Android, with its own vehicle simulator. | private |
+| **LeafShift** | Testing how lab-trained crop disease models can cope with field photos. | private |
 | **Critter Quest** | A 3D monster-catching game in the browser. | [code](https://github.com/Samahith2311/Critter-Quest) |
 | **ForensiFace** | Research on rebuilding faces from damaged CCTV footage. | private |
 | **The Orrery** | A mechanical solar system you turn by scrolling. | [code](https://github.com/Samahith2311/3D-website-page) |
@@ -45,11 +47,11 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
   <img src="assets/rain-water.svg" width="100%" alt="My C++ two pointer solution to Trapping Rain Water running step by step; it traps 6 units.">
 </a></p>
 
-<p><img src="assets/quicksort.svg" width="100%" alt="Quicksort sorting my tools by how many projects use them: TypeScript 13, Python 11, React 10, JavaScript 10, and so on."></p>
+<p><img src="assets/quicksort.svg" width="100%" alt="Quicksort sorting my tools by how many projects use them: TypeScript 14, Python 13, React 11, JavaScript 10, and so on."></p>
 
-**Also in my toolbox:** Dart, Flutter, Kotlin, Java, C, PyTorch, OpenCV, Tailwind CSS, MySQL, Firebase, Vercel, Netlify, Render, Google Cloud, Figma, Power BI, Postman and Git.
+**Also in my toolbox:** Dart, Flutter, Kotlin, Java, C, PyTorch, OpenCV, Tailwind CSS, MySQL, Firebase, Vercel, Netlify, Render, Google Cloud, Figma, Power BI, Postman, PostgreSQL, SQLite and Git.
 
-## All 36 projects
+## All 39 projects
 
 <details>
 <summary><b>My startup</b> &nbsp;(1)</summary>
@@ -69,20 +71,22 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 
 </details>
 <details>
-<summary><b>Security and research</b> &nbsp;(4)</summary>
+<summary><b>Security and research</b> &nbsp;(5)</summary>
 <br>
 
 - **ForensiFace**: Research on rebuilding faces from damaged CCTV footage. <sub>Python · PyTorch · OpenCV · Streamlit</sub> (private)
+- **LeafShift**: Testing how lab-trained crop disease models can cope with field photos. <sub>Python · PyTorch</sub> (private)
 - **SENTINEL-X**: A security operations console with its own safe attack simulator. Team project. <sub>Python · FastAPI · React · MongoDB</sub> ([code](https://github.com/Samahith2311/SENTINAL-X))
 - **Zero Trust Engine**: Links identity and cloud logs into attack chains. 2nd place at HACKMITTEN 3.0. <sub>Python · FastAPI · React · MongoDB</sub> ([code](https://github.com/Samahith2311/TEAMF40-ZERO-TRUST-IDENTITY-PROTECTION))
 - **MalwareLab**: Static analysis of Windows executables with explainable risk indicators. <sub>Python · FastAPI · React · TypeScript</sub> ([code](https://github.com/Samahith2311/MalwareLab))
 
 </details>
 <details>
-<summary><b>Systems and AI tools</b> &nbsp;(5)</summary>
+<summary><b>Systems and AI tools</b> &nbsp;(6)</summary>
 <br>
 
 - **MirrorSync**: Mirrors a Windows screen over the network and sends input back. <sub>C++ · Kotlin · FFmpeg · SDL2</sub> (private)
+- **Vehicle Dashboard**: A connected-car dashboard for Android, with its own vehicle simulator. <sub>Dart · Flutter · Python · C++</sub> (private)
 - **voicetexts**: Offline dictation for Windows: hold a key, speak, and the text is typed. <sub>Python · Whisper · Ollama</sub> ([code](https://github.com/Samahith2311/voicetexts))
 - **VALLEYEYE**: Maps flood extent from satellite radar and which roads are cut off. <sub>Python · FastAPI</sub> ([code](https://github.com/Samahith2311/VALLEYEYE))
 - **SunoSamjho Live**: Live voice conversation across Indian languages, built on Gnani AI. <sub>TypeScript · React</sub> ([code](https://github.com/Samahith2311/demo-gnani-ai-))
@@ -90,10 +94,11 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 
 </details>
 <details>
-<summary><b>Web apps</b> &nbsp;(12)</summary>
+<summary><b>Web apps</b> &nbsp;(13)</summary>
 <br>
 
 - **Live Pass**: QR lunch coupons that change every 20 seconds, with a volunteer scanner. <sub>TypeScript · Express · SQLite</sub> ([code](https://github.com/Samahith2311/food-system))
+- **Portfolio website**: My projects hung from my name, one mark for each day I committed. <sub>TypeScript · Next.js · React</sub> ([live](https://portfolio-xi-henna-56.vercel.app/) · [code](https://github.com/Samahith2311/portfolio))
 - **Punter Scoreboard**: An unofficial Ricky Ponting statistics site with a compare tool. <sub>TypeScript · Next.js · Supabase</sub> ([code](https://github.com/Samahith2311/ricky-ponting-fan))
 - **Weather and World Clock**: Weather and local time for the cities you care about. <sub>JavaScript</sub> ([live](https://weatherworldclockdashboard.netlify.app/) · [code](https://github.com/Samahith2311/weather-clock-dashboard))
 - **Vaultly**: A learning-project password manager that encrypts in the browser. <sub>JavaScript · Web Crypto</sub> ([code](https://github.com/Samahith2311/password-manager))
@@ -111,8 +116,8 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 <summary><b>Games and 3D</b> &nbsp;(4)</summary>
 <br>
 
-- **The Orrery**: A mechanical solar system you turn by scrolling. <sub>TypeScript · three.js · React</sub> ([code](https://github.com/Samahith2311/3D-website-page))
 - **Critter Quest**: A 3D monster-catching game in the browser. <sub>TypeScript · three.js</sub> ([code](https://github.com/Samahith2311/Critter-Quest))
+- **The Orrery**: A mechanical solar system you turn by scrolling. <sub>TypeScript · three.js · React</sub> ([code](https://github.com/Samahith2311/3D-website-page))
 - **Air Draw**: Draw in the air while your webcam tracks your hand. <sub>JavaScript · MediaPipe</sub> ([code](https://github.com/Samahith2311/Air-Drawing))
 - **Rough Board**: A sketchy whiteboard in the browser. <sub>JavaScript · React</sub> ([code](https://github.com/Samahith2311/ROUGH-BOARD))
 
@@ -177,4 +182,4 @@ Custom NFC cards that open your profile the moment a phone touches them. **[Visi
 
 **Want your own tap-to-share card, or want to build something together?** [Email me](mailto:samahith23@hotmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/samahith23a/).
 
-<sub>Commit numbers: my own commits on all branches of 40 repositories, private and team repos included, merge commits left out, counted on 27 December 2026.</sub>
+<sub>Commit numbers: my own commits on all branches of my project repositories, private and team repos included, merge commits left out, counted on 1 January 2027.</sub>
